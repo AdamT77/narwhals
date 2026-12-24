@@ -2155,7 +2155,7 @@ typing = [
     { name = "narwhals", extra = ["pandas"], marker = "extra == 'extra-8-narwhals-cudf' and (extra == 'extra-8-narwhals-dask' or extra == 'extra-8-narwhals-modin' or extra == 'extra-8-narwhals-pandas' or extra == 'group-8-narwhals-extreme-minimum-versions' or extra == 'group-8-narwhals-extreme-not-so-old-versions' or extra == 'group-8-narwhals-extreme-pretty-old-versions' or extra == 'group-8-narwhals-typing') or extra == 'extra-8-narwhals-dask' and (extra == 'extra-8-narwhals-modin' or extra == 'group-8-narwhals-extreme-minimum-versions' or extra == 'group-8-narwhals-extreme-pretty-old-versions') or extra == 'extra-8-narwhals-modin' and (extra == 'extra-8-narwhals-pandas' or extra == 'group-8-narwhals-extreme-minimum-versions' or extra == 'group-8-narwhals-extreme-pretty-old-versions') or extra == 'extra-8-narwhals-pandas' and extra == 'group-8-narwhals-typing' or (extra == 'group-8-narwhals-core' or extra == 'group-8-narwhals-core-tests' or extra == 'group-8-narwhals-dev-core') and (extra == 'group-8-narwhals-extreme-minimum-versions' or extra == 'group-8-narwhals-extreme-not-so-old-versions' or extra == 'group-8-narwhals-extreme-pretty-old-versions') or extra == 'group-8-narwhals-extreme-minimum-versions' and (extra == 'group-8-narwhals-extreme-not-so-old-versions' or extra == 'group-8-narwhals-extreme-pretty-old-versions' or extra == 'group-8-narwhals-local-dev' or extra == 'group-8-narwhals-min-pyspark-version' or extra == 'group-8-narwhals-typing') or extra == 'group-8-narwhals-extreme-not-so-old-versions' and (extra == 'group-8-narwhals-extreme-pretty-old-versions' or extra == 'group-8-narwhals-local-dev' or extra == 'group-8-narwhals-min-pyspark-version' or extra == 'group-8-narwhals-typing') or extra == 'group-8-narwhals-extreme-pretty-old-versions' and (extra == 'group-8-narwhals-local-dev' or extra == 'group-8-narwhals-min-pyspark-version' or extra == 'group-8-narwhals-typing')" },
     { name = "pandas-stubs" },
     { name = "pizzlies" },
-    { name = "pyarrow-stubs", version = "26.0.1.20261223", source = { registry = "https://pypi.org/simple" } },
+    { name = "pyarrow-stubs", version = "26.0.1.20261224", source = { registry = "https://pypi.org/simple" } },
     { name = "pyrefly" },
     { name = "pyright" },
     { name = "pytest" },
@@ -3900,7 +3900,7 @@ wheels = [
 
 [[package]]
 name = "pyarrow-stubs"
-version = "26.0.1.20261223"
+version = "26.0.1.20261224"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-8-narwhals-cudf' and extra != 'extra-8-narwhals-modin' and extra == 'extra-8-narwhals-pandas' and extra != 'group-8-narwhals-extreme-minimum-versions' and extra != 'group-8-narwhals-extreme-not-so-old-versions' and extra != 'group-8-narwhals-extreme-pretty-old-versions' and extra == 'group-8-narwhals-typing'",
@@ -3941,9 +3941,9 @@ resolution-markers = [
 dependencies = [
     { name = "pyarrow", version = "27.0.0", source = { registry = "https://pypi.org/simple" } },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a1/65/85a7fdb4f5cd827e82d93bba40d886ac365889b13a5b28d15a7af4a90a88/pyarrow_stubs-26.0.1.20261223.tar.gz", hash = "sha256:8d33c90e987e207e16f626567ba002e8f2a1ce79f77b2dd6e0a498bc9a911254", size = 381836, upload-time = "2026-12-23T02:47:43.15Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d5/30/53ac67181b1bb1db6acf8894ddb02bdbcf7b5b06ef696b3d56129c02c661/pyarrow_stubs-26.0.1.20261224.tar.gz", hash = "sha256:791e4e43d5ae90a3a80e14a5f2d0d1384755b0a1fd894e5f0d698422573b9e4f", size = 390392, upload-time = "2026-12-24T03:30:17.893Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/0a/bf6943166f48f40974accdc047348218b3fc59c9c96d543d3616de85f969/pyarrow_stubs-26.0.1.20261223-py3-none-any.whl", hash = "sha256:80164ed81244a859ef5b5c846f503709fa3079c8aa6523850e0fd18ba90bf01c", size = 247829, upload-time = "2026-12-23T02:47:41.859Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/fb/5006dd79efd447ef7959878f0953ad3b95cdcefd1fcb35dc91793da2f0b9/pyarrow_stubs-26.0.1.20261224-py3-none-any.whl", hash = "sha256:41226273ab61c43bf88f2a4a6b73224d6017362a8e2cd8d68e39e57b25a1552c", size = 253021, upload-time = "2026-12-24T03:30:16.868Z" },
 ]
 
 [[package]]
@@ -4999,7 +4999,7 @@ wheels = [
 
 [[package]]
 name = "sqlframe"
-version = "4.13.2"
+version = "4.13.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "more-itertools" },
@@ -5007,9 +5007,9 @@ dependencies = [
     { name = "sqlglot" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d7/78/117639cebcd5e78d62ca161962374cd8e0f0693e1f1d1b50f2fb4f079391/sqlframe-4.13.2.tar.gz", hash = "sha256:e6703d25382ddcc899e1ebea455ba59311e9be467ecff25ef4a6a04e7db513a8", size = 17700374, upload-time = "2026-12-23T02:07:36.887Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ac/96/c577f7a42509a0f116c7434b9f4a008b8c8863984f539a219bf87a78855e/sqlframe-4.13.3.tar.gz", hash = "sha256:a7c50057f9baa7ed262a561163a2948664939c4dfd01a61b06377c793842addc", size = 17700420, upload-time = "2026-12-24T02:05:20.569Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/45/a4b037a77933a6c2caab211a67f3f4760c5c2c0c99d3fd7e6c9131e18293/sqlframe-4.13.2-py3-none-any.whl", hash = "sha256:0c40fc847a292b3410b73cd3e670f5237b557c32f5dc2247e6ef0a2682540874", size = 263136, upload-time = "2026-12-23T02:07:35.24Z" },
+    { url = "https://files.pythonhosted.org/packages/00/1b/605e87c4d5175795049f991a1687bbe135f539520ee32f993e58be68a5b6/sqlframe-4.13.3-py3-none-any.whl", hash = "sha256:3eac5b73d8a6a564f742742c60fbc56e3560c6fa7bd940cf9db4278356466579", size = 263137, upload-time = "2026-12-24T02:05:18.407Z" },
 ]
 
 [[package]]
